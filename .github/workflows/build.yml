@@ -1,4 +1,4 @@
-name: Build web app
+name: Build and deploy web app
 
 on:
   push:
@@ -11,7 +11,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: web-build-${{ github.ref }}
+  group: web-deploy-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -34,10 +34,23 @@ jobs:
       - name: Build web app
         run: npm run build
 
-      - name: Upload build artifact
-        uses: actions/upload-artifact@v4
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
         with:
-          name: web-app-dist
           path: dist/
-          if-no-files-found: error
-          retention-days: 14
+
+  deploy:
+    name: Deploy to GitHub Pages
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy site
+        id: deployment
+        uses: actions/deploy-pages@v4
