@@ -1,0 +1,14 @@
+{
+  "prompt": { "t": "pair", "cue": "prompt: به‌موقع / یادآوری", "scene": "prompt یعنی سریع و به‌موقع (prompt reply)؛ همچنین فرمان (در کامپیوتر) و یادآوریِ متن برای بازیگر (actor's prompt)." },
+  "hasty": { "t": "family", "cue": "haste → hasty؛ More haste, less speed", "scene": "haste یعنی عجله؛ hasty یعنی عجولانه. ضرب‌المثل: More haste, less speed = هرچه عجله بیشتر، کار دیرتر." },
+  "scorch": { "t": "family", "cue": "scorching hot = سوزان", "scene": "scorching hot day یعنی روزِ سوزان؛ scorch یعنی سطحی سوزاندن: علف‌ها در آفتاب scorched شدند." },
+  "tempest": { "t": "family", "cue": "The Tempest (شکسپیر)", "scene": "The Tempest نام نمایشنامه‌ی شکسپیر است: طوفان. a tempest in a teapot = هیاهوی بی‌مورد." },
+  "soothe": { "t": "spell", "cue": "soothe: مثل smooth (نرم) با دو o", "scene": "شکلش مثل smooth (نرم) است؛ دو o را مثل دو چشمِ بسته‌ی آرام به یاد بسپار. soothe a baby = آرام کردن بچه." },
+  "sympathetic": { "t": "root", "cue": "sym + path = احساسِ مشترک", "scene": "path یعنی احساس و رنج: sympathy (همدردی)، sympathetic (همدل)، apathetic (بی‌تفاوت)، pathetic (حزن‌انگیز)." },
+  "redeem": { "t": "chunk", "cue": "redeem yourself = خودت را ثابت کن", "scene": "redeem یعنی دوباره ارزش دادن: جبران کردن. redeem a coupon = استفاده از کوپن. redemption = بازخرید." },
+  "resume": { "t": "pair", "cue": "resume (ادامه دادن) / résumé (رزومه)", "scene": "resume یعنی از سر گرفتن؛ با é فرانسوی: résumé یعنی رزومه. هر دو «دوباره گرفتن»." },
+  "harmony": { "t": "family", "cue": "harmony = هم‌نوایی", "scene": "در موسیقی harmony یعنی نت‌هایی که خوب با هم می‌نشینند؛ در زندگی: هماهنگی. harmonious = هماهنگ." },
+  "refrain": { "t": "root", "cue": "refrain: خودداری / ترجیع‌بند", "scene": "refrain دو معنی دارد: خودداری کردن (refrain from smoking) و ترجیع‌بندِ آهنگ. re- یعنی عقب کشیدن." },
+  "illegal": { "t": "root", "cue": "il-legal = نه قانونی", "scene": "il- قبل از l (illegal)، im- قبل از m (impossible)، ir- قبل از r (irregular): هر سه یعنی «نه»." },
+  "narcotic": { "t": "root", "cue": "narc = خواب‌آلودگی", "scene": "narcosis یعنی بیهوشی با دارو؛ narcotic یعنی ماده‌ی مخدر. خواب‌آور و بی‌حس‌کننده." }
+}
