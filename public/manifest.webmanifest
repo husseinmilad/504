@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "واژه‌راه ۵۰۴",
+  "short_name": "واژه‌راه",
+  "description": "اپلیکیشن تعاملی یادگیری ۵۰۴ واژه ضروری انگلیسی با ترجمه فارسی، مثال و تلفظ.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#f6f6f2",
+  "theme_color": "#f6f6f2",
+  "categories": ["education", "learning"],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
